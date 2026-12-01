@@ -6,7 +6,7 @@ Ready-to-use [Raspberry Pi OS](https://www.raspberrypi.com/software/) images tha
 
 PiCompose builds on the official Raspberry Pi OS and adds everything a voice satellite needs: the audio drivers of the supported voice hardware, the [PipeWire](https://pipewire.org/) audio server, [Docker](https://www.docker.com/) and a small manager that deploys your projects at boot and keeps them up to date. There is no manual setup. Write the image to an SD card, set your Wi-Fi in the [Raspberry Pi Imager](#installation), put the card into the Raspberry Pi and power it on.
 
-![Included in the Linux-Voice-Assistant images: Linux Voice Assistant, Snapcast, Music Assistant Local Audio and the Bluetooth proxy](docs/picompose_software.svg)
+![Included in the Linux-Voice-Assistant images: Linux Voice Assistant, Snapcast, Music Assistant Local Audio, the Bluetooth proxy and the Linux Peripheral Controller](docs/picompose_software.svg)
 
 ![PiCompose: Plug and play. SD card in, power on. Ready to talk.](docs/picompose_plug_and_play.svg)
 

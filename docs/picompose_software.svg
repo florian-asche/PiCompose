@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="60" viewBox="0 0 720 60" role="img" aria-label="Included in the Linux-Voice-Assistant images: Linux Voice Assistant for Home Assistant, Snapcast, Music Assistant Local Audio and the Bluetooth proxy.">
-  <title>Included in the Linux-Voice-Assistant images: Linux Voice Assistant for Home Assistant, Snapcast, Music Assistant Local Audio and the Bluetooth proxy.</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="60" viewBox="0 0 880 60" role="img" aria-label="Included in the Linux-Voice-Assistant images: Linux Voice Assistant for Home Assistant, Snapcast, Music Assistant Local Audio, the Bluetooth proxy and the Linux Peripheral Controller.">
+  <title>Included in the Linux-Voice-Assistant images: Linux Voice Assistant for Home Assistant, Snapcast, Music Assistant Local Audio, the Bluetooth proxy and the Linux Peripheral Controller.</title>
   <defs>
-    <clipPath id="round"><rect width="720" height="60" rx="8"/></clipPath>
+    <clipPath id="round"><rect width="880" height="60" rx="8"/></clipPath>
   </defs>
   <g clip-path="url(#round)">
-    <rect width="720" height="60" fill="#2b2f36"/>
+    <rect width="880" height="60" fill="#2b2f36"/>
     <rect width="64" height="60" fill="#18bcf2"/>
   </g>
 
@@ -28,4 +28,56 @@
   <image x="552" y="14" width="32" height="32" xlink:href="data:image/png;base64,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"/>
   <text x="594" y="27" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#fff">Bluetooth</text>
   <text x="594" y="41" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#fff">proxy</text>
+
+  <svg x="708" y="14" width="32" height="32" viewBox="0 0 256 256">
+<rect width="256" height="256" rx="56" fill="#1e293b"/>
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <path d="M128.0 33.0L128.0 16.0" stroke="#18bcf2" stroke-opacity="0.45"/>
+    <path d="M148.4 35.7L152.8 19.3" stroke="#18bcf2" stroke-opacity="0.49"/>
+    <path d="M167.5 43.6L176.0 28.9" stroke="#18bcf2" stroke-opacity="0.53"/>
+    <path d="M183.9 56.1L195.9 44.1" stroke="#18bcf2" stroke-opacity="0.58"/>
+    <path d="M196.4 72.5L211.1 64.0" stroke="#18bcf2" stroke-opacity="0.62"/>
+    <path d="M204.3 91.6L220.7 87.2" stroke="#22d3ee" stroke-opacity="0.66"/>
+    <path d="M207.0 112.0L224.0 112.0" stroke="#22d3ee" stroke-opacity="0.70"/>
+    <path d="M204.3 132.4L220.7 136.8" stroke="#22d3ee" stroke-opacity="0.75"/>
+    <path d="M196.4 151.5L211.1 160.0" stroke="#22d3ee" stroke-opacity="0.79"/>
+    <path d="M183.9 167.9L195.9 179.9" stroke="#67e8f9" stroke-opacity="0.83"/>
+    <path d="M167.5 180.4L176.0 195.1" stroke="#67e8f9" stroke-opacity="0.87"/>
+    <path d="M148.4 188.3L152.8 204.7" stroke="#67e8f9" stroke-opacity="0.92"/>
+    <path d="M128.0 191.0L128.0 208.0" stroke="#67e8f9" stroke-opacity="0.96"/>
+    <path d="M107.6 188.3L103.2 204.7" stroke="#67e8f9" stroke-opacity="1.00"/>
+    <path d="M88.5 180.4L80.0 195.1" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M72.1 167.9L60.1 179.9" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M59.6 151.5L44.9 160.0" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M51.7 132.4L35.3 136.8" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M49.0 112.0L32.0 112.0" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M51.7 91.6L35.3 87.2" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M59.6 72.5L44.9 64.0" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M72.1 56.1L60.1 44.1" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M88.5 43.6L80.0 28.9" stroke="#334155" stroke-opacity="1.00"/>
+    <path d="M107.6 35.7L103.2 19.3" stroke="#334155" stroke-opacity="1.00"/>
+  </g>
+  <g transform="translate(128 112) scale(0.6) translate(-128 -117)">
+  <ellipse cx="128" cy="126" rx="58" ry="70" fill="#0f172a"/>
+  <ellipse cx="128" cy="142" rx="38" ry="50" fill="#fff"/>
+  <g stroke="#18bcf2" stroke-width="8" stroke-linecap="round">
+    <path d="M110 140v16M122 128v40M134 120v56M146 134v28"/>
+  </g>
+  <circle cx="108" cy="88" r="9" fill="#fff"/><circle cx="148" cy="88" r="9" fill="#fff"/>
+  <circle cx="110" cy="90" r="4" fill="#0f172a"/><circle cx="146" cy="90" r="4" fill="#0f172a"/>
+  <path d="M118 102l10 12 10-12z" fill="#fbbf24"/>
+  <path d="M70 96a58 58 0 0 1 116 0" fill="none" stroke="#fbbf24" stroke-width="8" stroke-linecap="round"/>
+  <rect x="60" y="90" width="15" height="28" rx="7.5" fill="#fbbf24"/><rect x="181" y="90" width="15" height="28" rx="7.5" fill="#fbbf24"/>
+  <path d="M188 116q0 26-34 30" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+  <rect x="140" y="136" width="18" height="28" rx="9" fill="#fff" stroke="#fbbf24" stroke-width="5" transform="rotate(20 149 150)"/>
+  </g>
+  <g transform="translate(212 204)">
+    <circle r="22" fill="#fbbf24" stroke="#fff" stroke-width="4"/>
+    <circle r="9" fill="#fff" fill-opacity=".85"/>
+    <path d="M-30-20a38 38 0 0 1 14-14M-34-6a44 44 0 0 1 4-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-opacity=".8"/>
+  </g>
+  <text x="104" y="238" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="34" fill="#fff">LPC</text>
+  </svg>
+  <text x="750" y="27" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#fff">Linux Peripheral</text>
+  <text x="750" y="41" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#fff">Controller</text>
 </svg>
